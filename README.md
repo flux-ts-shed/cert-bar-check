@@ -1,0 +1,1 @@
+Reads host targets from a TOML config, checks remaining SSL certificate days via openssl, and prints a minimal ASCII bar chart with clean SIGPIPE handling.
